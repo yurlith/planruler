@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PlanRuler privacy policy">
+  <meta name="theme-color" content="#0b1830">
+  <title>Privacy policy — PlanRuler</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="policy">
+    <a class="back" href="index.html">← Back to PlanRuler</a>
+    <header>
+      <p class="section-label">Effective 21 August 2026</p>
+      <h1>Privacy policy</h1>
+      <p>PlanRuler is an offline-first Android application published by VeraqisTech.
+        This policy explains how the app handles documents, measurements and optional CRM data.</p>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>PlanRuler does not collect personal data, share data with third parties, display
+        advertising or use analytics. The app does not request Android's internet permission.
+        Work is processed and stored locally on the user's device.</p>
+    </section>
+
+    <section>
+      <h2>Documents and measurements</h2>
+      <p>PDF, PNG and JPEG documents are opened through Android's system file picker. PlanRuler
+        stores project measurements and a read-only reference to the selected document locally.
+        It uploads neither source documents nor project data to a developer-controlled server.</p>
+      <p>Exports are written only to a destination explicitly selected by the user through the
+        Android system file picker. The user controls any later sharing of exported files.</p>
+    </section>
+
+    <section>
+      <h2>Photo metadata and depth data</h2>
+      <p>The optional photo inspector processes metadata on the device. Its local camera profile
+        can retain a source SHA-256 value and normalised optical observations. It does not retain
+        GPS coordinates or camera serial numbers. Decoded depth payloads are held in memory only
+        while the source photo is open and are not stored in project, CRM or backup data.</p>
+    </section>
+
+    <section>
+      <h2>Optional local CRM</h2>
+      <p>The optional CRM can store client names, phone numbers, email addresses, site addresses
+        and work-order notes. This data belongs to the user and their customers and remains on the
+        device. Sensitive CRM fields are encrypted at rest with AES-256-GCM using a per-account key
+        held by Android Keystore.</p>
+      <p>A local PIN protects each CRM profile. The PIN itself is not stored. Deleting a client
+        permanently removes that client's local record and work orders. Deleting a CRM profile
+        removes its local records and releases its Android Keystore key.</p>
+    </section>
+
+    <section>
+      <h2>Backups and retention</h2>
+      <p>Android cloud backup is disabled for PlanRuler. The app can create an encrypted
+        <code>.planruler-backup</code> file only when the user explicitly chooses a destination.
+        Clearing the app's storage removes locally stored projects, settings and CRM data.
+        Previously exported files remain under the user's control outside the app.</p>
+    </section>
+
+    <section>
+      <h2>Children and third-party services</h2>
+      <p>PlanRuler is a professional field-work tool and is not directed to children. The app
+        contains no advertising SDK, analytics SDK, social login, cloud account or embedded
+        third-party tracking service.</p>
+    </section>
+
+    <section>
+      <h2>Changes and support</h2>
+      <p>Material changes to this policy will be published on this page with a new effective date.
+        Questions and deletion assistance can be requested through the
+        <a href="https://github.com/yurlith/planruler/issues">PlanRuler support tracker</a>.</p>
+    </section>
+  </main>
+</body>
+</html>

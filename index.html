@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PlanRuler — офлайн-измерения по планам, монтажные расчёты и локальная CRM для монтажников.">
+  <meta name="theme-color" content="#0b1830">
+  <title>PlanRuler — рабочий центр монтажника</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="PlanRuler, на главную">
+      <img src="assets/logo.svg" width="42" height="42" alt="">
+      <span>PlanRuler</span>
+    </a>
+    <nav aria-label="Основная навигация">
+      <a href="#possibilities">Возможности</a>
+      <a href="#download">Скачать</a>
+      <a href="privacy.html">Конфиденциальность</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Версия 1.5.0 готова к тестированию</p>
+        <h1>Расчёты и планы без инженерной перегрузки</h1>
+        <p class="lead">PlanRuler помогает монтажнику открыть план, снять размеры,
+          посчитать материалы и сохранить результат — прямо на объекте и без интернета.</p>
+        <div class="hero-actions" id="download">
+          <a class="button primary" href="downloads/PlanRuler-1.5.0-10500.apk" download>
+            Скачать APK <span>1.5.0</span>
+          </a>
+          <a class="button secondary" href="#install">Как установить</a>
+        </div>
+        <div class="release-meta" aria-label="Сведения о сборке">
+          <span>Android 8.0+</span>
+          <span>Без рекламы</span>
+          <span>Работает офлайн</span>
+        </div>
+      </div>
+      <figure class="phone-shot">
+        <div class="phone-frame">
+          <img src="assets/planruler-home.png" alt="Главный экран PlanRuler с проектами, мастерской и CRM">
+        </div>
+        <figcaption>Подписанная release-сборка на Android Emulator</figcaption>
+      </figure>
+    </section>
+
+    <section class="announcement" aria-labelledby="announcement-title">
+      <div>
+        <p class="section-label">Объявление о релизе</p>
+        <h2 id="announcement-title">PlanRuler 1.5.0: первый подписанный релиз-кандидат</h2>
+      </div>
+      <p>Сборка уже проходит внутреннее тестирование Google Play. На сайте доступен тот же
+        подписанный APK для прямой установки и проверки на реальных устройствах.</p>
+    </section>
+
+    <section class="features" id="possibilities" aria-labelledby="features-title">
+      <div class="section-heading">
+        <p class="section-label">Одна понятная мастерская</p>
+        <h2 id="features-title">От плана до монтажного результата</h2>
+      </div>
+      <div class="feature-grid">
+        <article>
+          <span class="feature-number">01</span>
+          <h3>Измерения 2D</h3>
+          <p>PDF, PNG и JPEG, ручная калибровка, длины, площади, углы, слои и шаблоны.</p>
+        </article>
+        <article>
+          <span class="feature-number">02</span>
+          <h3>Монтажная мастерская</h3>
+          <p>Трубы, смещения, резы, сварные зазоры, фланцы, болтовые круги и раскрой хлыстов.</p>
+        </article>
+        <article>
+          <span class="feature-number">03</span>
+          <h3>Проекты и CRM</h3>
+          <p>Клиенты, заказы и заметки остаются на устройстве; чувствительные поля зашифрованы.</p>
+        </article>
+        <article>
+          <span class="feature-number">04</span>
+          <h3>Понятный экспорт</h3>
+          <p>CSV, JSON и аннотированный PDF с масштабом, легендой и сведениями о проекте.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="install" id="install" aria-labelledby="install-title">
+      <div>
+        <p class="section-label">Прямая установка</p>
+        <h2 id="install-title">Три шага для проверки APK</h2>
+      </div>
+      <ol>
+        <li><strong>Скачайте APK</strong><span>Файл подписан отдельным ключом PlanRuler.</span></li>
+        <li><strong>Разрешите установку</strong><span>Android может попросить разрешение для браузера.</span></li>
+        <li><strong>Проверьте на объекте</strong><span>Создайте тестовый проект и сравните расчёты вручную.</span></li>
+      </ol>
+      <p class="checksum"><strong>SHA-256</strong><code>3A76523A94C281385170287D16B0AFDAAF4FBD34784FC754601C12994C2EDDB0</code></p>
+    </section>
+
+    <section class="notice">
+      <h2>Важно перед работой</h2>
+      <p>Предварительные HVAC- и монтажные расчёты предназначены для ориентировки на объекте.
+        Они не заменяют квалифицированного инженера, применимые нормы и контрольные замеры.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand footer-brand">
+      <img src="assets/logo.svg" width="34" height="34" alt="">
+      <span>PlanRuler</span>
+    </div>
+    <p>Офлайн-инструменты для монтажной работы.</p>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="https://github.com/yurlith/planruler/issues">Поддержка</a>
+    </div>
+  </footer>
+</body>
+</html>
