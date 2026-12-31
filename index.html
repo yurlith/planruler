@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="PlanRuler — офлайн-измерения по планам, монтажные расчёты и локальная CRM для монтажников.">
+  <meta name="description" content="PlanRuler — офлайн-измерения по планам, изометрия труб и монтажные расчёты для монтажников.">
   <meta name="theme-color" content="#0b1830">
   <title>PlanRuler — рабочий центр монтажника</title>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
@@ -25,13 +25,13 @@
   <main id="top">
     <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow"><span></span> Версия 1.5.0 готова к тестированию</p>
+        <p class="eyebrow"><span></span> Версия 1.16.0 готова к тестированию</p>
         <h1>Расчёты и планы без инженерной перегрузки</h1>
         <p class="lead">PlanRuler помогает монтажнику открыть план, снять размеры,
           посчитать материалы и сохранить результат — прямо на объекте и без интернета.</p>
         <div class="hero-actions" id="download">
-          <a class="button primary" href="downloads/PlanRuler-1.5.0-10500.apk" download>
-            Скачать APK <span>1.5.0</span>
+          <a class="button primary" href="downloads/PlanRuler-1.16.0-11600.apk" download>
+            Скачать APK <span>1.16.0</span>
           </a>
           <a class="button secondary" href="#install">Как установить</a>
         </div>
@@ -43,7 +43,7 @@
       </div>
       <figure class="phone-shot">
         <div class="phone-frame">
-          <img src="assets/planruler-home.png" alt="Главный экран PlanRuler с проектами, мастерской и CRM">
+          <img src="assets/planruler-home.png" alt="Главный экран PlanRuler">
         </div>
         <figcaption>Подписанная release-сборка на Android Emulator</figcaption>
       </figure>
@@ -52,10 +52,11 @@
     <section class="announcement" aria-labelledby="announcement-title">
       <div>
         <p class="section-label">Объявление о релизе</p>
-        <h2 id="announcement-title">PlanRuler 1.5.0: первый подписанный релиз-кандидат</h2>
+        <h2 id="announcement-title">PlanRuler 1.16.0: изометрия труб и длина реза</h2>
       </div>
-      <p>Сборка уже проходит внутреннее тестирование Google Play. На сайте доступен тот же
-        подписанный APK для прямой установки и проверки на реальных устройствах.</p>
+      <p>Рисуйте трассу с шагом от 1 мм, ставьте фланцы, тройники и переходы Nussbaum и Geberit
+        и сразу видите длину реза. Справочник на 1094 фитинга работает без интернета.
+        Раздел CRM и тепловые расчёты убраны из меню.</p>
     </section>
 
     <section class="features" id="possibilities" aria-labelledby="features-title">
@@ -76,13 +77,13 @@
         </article>
         <article>
           <span class="feature-number">03</span>
-          <h3>Проекты и CRM</h3>
-          <p>Клиенты, заказы и заметки остаются на устройстве; чувствительные поля зашифрованы.</p>
+          <h3>Изометрия труб</h3>
+          <p>Точные длины, ответвления, фитинги из каталога, длина реза и ведомость материалов.</p>
         </article>
         <article>
           <span class="feature-number">04</span>
           <h3>Понятный экспорт</h3>
-          <p>CSV, JSON и аннотированный PDF с масштабом, легендой и сведениями о проекте.</p>
+          <p>CSV, JSON и аннотированный PDF для планов; PDF, SVG, DXF и CSV для изометрии.</p>
         </article>
       </div>
     </section>
@@ -97,12 +98,12 @@
         <li><strong>Разрешите установку</strong><span>Android может попросить разрешение для браузера.</span></li>
         <li><strong>Проверьте на объекте</strong><span>Создайте тестовый проект и сравните расчёты вручную.</span></li>
       </ol>
-      <p class="checksum"><strong>SHA-256</strong><code>3A76523A94C281385170287D16B0AFDAAF4FBD34784FC754601C12994C2EDDB0</code></p>
+      <p class="checksum"><strong>SHA-256</strong><code>TODO-SHA256-SIGNED-APK</code></p>
     </section>
 
     <section class="notice">
       <h2>Важно перед работой</h2>
-      <p>Предварительные HVAC- и монтажные расчёты предназначены для ориентировки на объекте.
+      <p>Предварительные монтажные расчёты предназначены для ориентировки на объекте.
         Они не заменяют квалифицированного инженера, применимые нормы и контрольные замеры.</p>
     </section>
   </main>
@@ -115,6 +116,7 @@
     <p>Офлайн-инструменты для монтажной работы.</p>
     <div class="footer-links">
       <a href="privacy.html">Privacy policy</a>
+      <a href="https://github.com/yurlith/planruler-android">Исходный код</a>
       <a href="https://github.com/yurlith/planruler/issues">Поддержка</a>
     </div>
   </footer>
